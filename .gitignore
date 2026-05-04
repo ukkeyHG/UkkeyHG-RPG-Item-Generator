@@ -1,0 +1,17 @@
+# Python キャッシュファイル
+__pycache__/
+*.py[cod]
+*$py.class
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code ローカル設定（セッションごとのファイル）
+.claude/
+
+# OS 一時ファイル
+Thumbs.db
+Desktop.ini
